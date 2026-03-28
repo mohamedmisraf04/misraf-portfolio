@@ -61,7 +61,7 @@ const Contact = () => {
               <div>
                 <p className="text-sm text-gray-400 mb-1">Email Me</p>
                 <a href="mailto:mohamedmisraf04.@gmail.com" className="text-white font-medium hover:text-accent-pink transition-colors">
-                  mohamedmisraf04.@gmail.com
+                  mohamedmisraf04@gmail.com
                 </a>
               </div>
             </motion.div>
